@@ -1,3 +1,6 @@
+> **Maintained by [Chaitanya Dhamdhere](https://github.com/chaitu0608)** as part of [Agent Stack](https://github.com/chaitu0608/agent-stack).
+> Swarm guide: [AGENT-STACK.md](AGENT-STACK.md) · Upstream: [RAIT-09/obsidian-agent-client](https://github.com/RAIT-09/obsidian-agent-client) · License: Apache-2.0
+
 <h1 align="center">Agent Client Plugin for Obsidian</h1>
 
 <p align="center">
